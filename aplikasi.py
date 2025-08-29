@@ -6,7 +6,7 @@ menu = st.sidebar.radio("Pilih Fitur:", ["Kalkulator", "Konversi Suhu", "Deret F
 
 # ---------------- Fitur Kalkulator ----------------
 if menu == "Kalkulator":
-    st.header("🧮 Kalkulator Sederhana")
+    st.header("Kalkulator Sederhana")
     a = st.number_input("Masukkan angka pertama:", value=0.0, format="%.2f")
     b = st.number_input("Masukkan angka kedua:", value=0.0, format="%.2f")
     operator = st.selectbox("Pilih operator:", ["+", "-", "*", "/"])
@@ -27,7 +27,7 @@ if menu == "Kalkulator":
 
 # ---------------- Fitur Konversi Suhu ----------------
 elif menu == "Konversi Suhu":
-    st.header("🌡 Konversi Suhu")
+    st.header("Konversi Suhu")
     suhu = st.number_input("Masukkan nilai suhu:", value=0.0, format="%.2f")
     asal = st.selectbox("Satuan asal:", ["Celcius", "Reamur", "Fahrenheit"])
     tujuan = st.selectbox("Konversi ke:", ["Celcius", "Reamur", "Fahrenheit"])
@@ -55,7 +55,7 @@ elif menu == "Konversi Suhu":
 
 # ---------------- Fitur Deret Fibonacci ----------------
 elif menu == "Deret Fibonacci":
-    st.header("🔢 Deret Fibonacci")
+    st.header("Deret Fibonacci")
     n = st.number_input("Masukkan jumlah n:", min_value=1, step=1)
     
     def fibonacci(n):
