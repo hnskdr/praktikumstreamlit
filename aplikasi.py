@@ -4,7 +4,7 @@ st.title("Aplikasi Multi-Fitur dengan Streamlit")
 st.sidebar.title("Navigasi")
 menu = st.sidebar.radio("Pilih Fitur:", ["Kalkulator", "Konversi Suhu", "Deret Fibonacci"])
 
-# ---------------- Fitur Kalkulator ----------------
+# ------ Kalkulator ------
 if menu == "Kalkulator":
     st.header("Kalkulator Sederhana")
     a = st.number_input("Masukkan angka pertama:", value=0.0, format="%.2f")
@@ -25,7 +25,7 @@ if menu == "Kalkulator":
                 result = "Error: Pembagian dengan nol!"
         st.success(f"Hasil: {result}")
 
-# ---------------- Fitur Konversi Suhu ----------------
+# ------ Konversi Suhu ------
 elif menu == "Konversi Suhu":
     st.header("Konversi Suhu")
     suhu = st.number_input("Masukkan nilai suhu:", value=0.0, format="%.2f")
@@ -53,7 +53,7 @@ elif menu == "Konversi Suhu":
         hasil = konversi_suhu(suhu, asal, tujuan)
         st.success(f"Hasil konversi: {hasil:.2f} {tujuan}")
 
-# ---------------- Fitur Deret Fibonacci ----------------
+# ------ Deret Fibonacci ------
 elif menu == "Deret Fibonacci":
     st.header("Deret Fibonacci")
     n = st.number_input("Masukkan jumlah n:", min_value=1, step=1)
